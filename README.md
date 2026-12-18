@@ -4,11 +4,8 @@ OTTER core
 ## Install OTTER
 
 ```
-python -m build
-python -m pip install dist/otter-1.0.0.tar.gz
+pip install .
 ```
-
-Or equivalently: `./bi.sh`
 
 ## Running OTTER
 
